@@ -11,6 +11,16 @@ There are a few main components of the Spree Amazon Payments extension.
 * Views/Partials
 
 
+Enabling Confirmation Step
+===================
+
+The current checkout does not have a confirmation step. Enabling the confirmation step involves making 2 minor changes.
+
+Remove line #102 from app/controllers/spree/amazon_controller.rb. To verify that this is up to date look for the comment "Remove the following line to enable the confirmation step." on line #101.
+
+Delete app/overrides/spree/checkout/_delivery/add_buttons_to_delivery.html.erb.deface.
+
+
 Amazon Controller
 ===================
 
